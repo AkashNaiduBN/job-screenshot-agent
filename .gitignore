@@ -1,0 +1,5 @@
+venv/
+.env
+chrome-profile/
+screenshots/
+__pycache__/
